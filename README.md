@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/signal.svg" width="830" alt="Unnati Mishra | Computer science, AI and ML | Python and TypeScript | Open to software engineering internships">
+<img src="assets/terminal-signal.svg" width="830" alt="Unnati Mishra | Computer science, AI and ML | Python and TypeScript | Open to software engineering internships">
 
 <img src="assets/skills.svg" width="830" alt="Three-time hackathon winner · Python · TypeScript · React · FastAPI · Open source">
 
@@ -10,11 +10,11 @@
 
 <img src="assets/h-links.svg" width="830" alt="~/links">
 
-<a href="https://www.linkedin.com/in/unnati-mishra-a5bb96378/"><img src="assets/connect.svg" width="260" alt="LINKEDIN · Unnati Mishra"></a> <a href="https://cred-verify-gold.vercel.app/"><img src="assets/demo.svg" width="260" alt="LIVE DEMO · CredVerify"></a> <a href="https://github.com/search?q=author%3Aunnati10mishra-prog+is%3Apr&amp;type=pullrequests"><img src="assets/pulls.svg" width="260" alt="PULL REQUESTS · GitHub activity"></a>
+<a href="https://www.linkedin.com/in/unnati-mishra-a5bb96378/"><img src="assets/terminal-connect.svg" width="260" alt="LINKEDIN · Unnati Mishra"></a> <a href="https://cred-verify-gold.vercel.app/"><img src="assets/terminal-demo.svg" width="260" alt="LIVE DEMO · CredVerify"></a> <a href="https://github.com/search?q=author%3Aunnati10mishra-prog+is%3Apr&amp;type=pullrequests"><img src="assets/terminal-pulls.svg" width="260" alt="PULL REQUESTS · GitHub activity"></a>
 
 <img src="assets/h-projects.svg" width="830" alt="~/projects">
 
-<a href="https://github.com/unnati10mishra-prog/Life-Disruption-Engine-Project-"><img src="assets/engine.svg" width="400" alt="Life Disruption Engine — I modeled cascading outages across four synthetic environments and mapped recovery timelines in 3D. Python, FastAPI, NetworkX, Three.js. Open repository."></a> <a href="https://github.com/unnati10mishra-prog/CredVerify"><img src="assets/verify.svg" width="400" alt="CredVerify — I built QR verification for photos and live cameras, plus CSV checks for bulk certificate issuance. React, TypeScript, SQL, Vercel. Open repository."></a>
+<a href="https://github.com/unnati10mishra-prog/Life-Disruption-Engine-Project-"><img src="assets/terminal-engine.svg" width="400" alt="Life Disruption Engine — I modeled cascading outages across four synthetic environments and mapped recovery timelines in 3D. Python, FastAPI, NetworkX, Three.js. Open repository."></a> <a href="https://github.com/unnati10mishra-prog/CredVerify"><img src="assets/terminal-verify.svg" width="400" alt="CredVerify — I built QR verification for photos and live cameras, plus CSV checks for bulk certificate issuance. React, TypeScript, SQL, Vercel. Open repository."></a>
 
 <img src="assets/h-open-source.svg" width="830" alt="~/open-source">
 
