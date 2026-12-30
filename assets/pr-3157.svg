@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="830" height="60" viewBox="0 0 830 60" font-family="'JetBrains Mono','Cascadia Code',Consolas,'Liberation Mono',monospace">
+<title>microsoft/markitdown #3157 · Keep labels from merged cells · OPEN</title>
+<style>@keyframes blink{50%{opacity:.12}}@keyframes draw{from{stroke-dashoffset:100}to{stroke-dashoffset:0}}@keyframes enter{from{transform:translateY(6px);opacity:.1}to{transform:translateY(0);opacity:1}}.lamp{animation:blink 2.5s ease-in-out infinite}.caret{animation:blink 1.35s steps(2) infinite}.pulse{animation:draw 5s linear infinite}.intro{opacity:1}.title{fill:#79521e}.hint{fill:#69573f}@media(prefers-color-scheme:dark){.title{fill:#e8c98a}.hint{fill:#baaa90}}@media(prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<rect x="1" y="1" width="828" height="58" rx="9" fill="#0d0c09" stroke="#675131"/>
+<path d="M1 19V10Q1 1 10 1H30M800 59h20q9 0 9 -9v-10" stroke="#b8935f" stroke-width="2" fill="none"/>
+<text x="17" y="36" font-size="18" fill="#e8c98a" font-weight="700" >MarkItDown</text>
+<text x="141" y="36" font-size="16" fill="#b9ac93" font-weight="400" >#3157</text>
+<text x="220" y="36" font-size="17" fill="#f5eee0" font-weight="400" >Keep labels from merged cells</text>
+<circle cx="694" cy="30" r="4" fill="#5ad699" class=""/>
+<text x="707" y="36" font-size="15" fill="#5ad699" font-weight="600" >OPEN</text>
+<path d="M795 36l13 -13m-12 0h12v12" stroke="#e8c98a" stroke-width="2" fill="none"/>
+</svg>

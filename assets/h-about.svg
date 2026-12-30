@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="830" height="68" viewBox="0 0 830 68" font-family="'JetBrains Mono','Cascadia Code',Consolas,'Liberation Mono',monospace">
+<title>~/about</title>
+<style>@keyframes blink{50%{opacity:.12}}@keyframes draw{from{stroke-dashoffset:100}to{stroke-dashoffset:0}}@keyframes enter{from{transform:translateY(6px);opacity:.1}to{transform:translateY(0);opacity:1}}.lamp{animation:blink 2.5s ease-in-out infinite}.caret{animation:blink 1.35s steps(2) infinite}.pulse{animation:draw 5s linear infinite}.intro{opacity:1}.title{fill:#79521e}.hint{fill:#69573f}@media(prefers-color-scheme:dark){.title{fill:#e8c98a}.hint{fill:#baaa90}}@media(prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<text x="3" y="27" font-size="25" fill="#e8c98a" font-weight="700" class="title">~/about</text>
+<text x="826" y="25" font-size="15" fill="#b8935f" font-weight="600" text-anchor="end" class="hint">// 00</text>
+<path d="M3 37H827" stroke="#b8935f" stroke-width="1" fill="none"/>
+<text x="5" y="60" font-size="16" fill="#35a570" font-weight="700" >$</text>
+<text x="26" y="60" font-size="16" fill="#b9ac93" font-weight="400" class="hint">cat profile.yml</text>
+</svg>

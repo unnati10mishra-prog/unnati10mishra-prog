@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="830" height="32" viewBox="0 0 830 32" font-family="'JetBrains Mono','Cascadia Code',Consolas,'Liberation Mono',monospace">
+<title>Three-time hackathon winner · Python · TypeScript · React · FastAPI · Open source</title>
+<style>@keyframes blink{50%{opacity:.12}}@keyframes draw{from{stroke-dashoffset:100}to{stroke-dashoffset:0}}@keyframes enter{from{transform:translateY(6px);opacity:.1}to{transform:translateY(0);opacity:1}}.lamp{animation:blink 2.5s ease-in-out infinite}.caret{animation:blink 1.35s steps(2) infinite}.pulse{animation:draw 5s linear infinite}.intro{opacity:1}.title{fill:#79521e}.hint{fill:#69573f}@media(prefers-color-scheme:dark){.title{fill:#e8c98a}.hint{fill:#baaa90}}@media(prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<rect x="0" y="1" width="225" height="30" rx="0" fill="#b8935f" stroke="none"/>
+<text x="112.5" y="22" font-size="16" fill="#0d0c09" font-weight="700" text-anchor="middle">3× HACKATHON WINNER</text>
+<rect x="232" y="1" width="99" height="30" rx="0" fill="#b8935f" stroke="none"/>
+<text x="281.5" y="22" font-size="16" fill="#0d0c09" font-weight="700" text-anchor="middle">PYTHON</text>
+<rect x="338" y="1" width="137" height="30" rx="0" fill="#b8935f" stroke="none"/>
+<text x="406.5" y="22" font-size="16" fill="#0d0c09" font-weight="700" text-anchor="middle">TYPESCRIPT</text>
+<rect x="482" y="1" width="85" height="30" rx="0" fill="#b8935f" stroke="none"/>
+<text x="524.5" y="22" font-size="16" fill="#0d0c09" font-weight="700" text-anchor="middle">REACT</text>
+<rect x="574" y="1" width="106" height="30" rx="0" fill="#b8935f" stroke="none"/>
+<text x="627" y="22" font-size="16" fill="#0d0c09" font-weight="700" text-anchor="middle">FASTAPI</text>
+<rect x="687" y="1" width="143" height="30" rx="0" fill="#3fb97a" stroke="none"/>
+<text x="758.5" y="22" font-size="16" fill="#0d0c09" font-weight="700" text-anchor="middle">OPEN SOURCE</text>
+</svg>

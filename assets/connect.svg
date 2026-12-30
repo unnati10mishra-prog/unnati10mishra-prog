@@ -1,1 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="112" height="34" viewBox="0 0 112 34" fill="none" font-family="Arial, Helvetica, sans-serif"><title>LinkedIn</title><rect width="112" height="34" rx="7" fill="#0967b3"/><g stroke="white" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" transform="translate(11 8)"><path d="M2 16V7M7 16V7M7 11C7 5 16 5 16 11V16" stroke-width="3"/><circle cx="2" cy="2" r="1" fill="white"/></g><text x="37" y="22.5" font-weight="bold" font-size="15" fill="white">LinkedIn</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="260" height="78" viewBox="0 0 260 78" font-family="'JetBrains Mono','Cascadia Code',Consolas,'Liberation Mono',monospace">
+<title>LINKEDIN · Unnati Mishra</title>
+<style>@keyframes blink{50%{opacity:.12}}@keyframes draw{from{stroke-dashoffset:100}to{stroke-dashoffset:0}}@keyframes enter{from{transform:translateY(6px);opacity:.1}to{transform:translateY(0);opacity:1}}.lamp{animation:blink 2.5s ease-in-out infinite}.caret{animation:blink 1.35s steps(2) infinite}.pulse{animation:draw 5s linear infinite}.intro{opacity:1}.title{fill:#79521e}.hint{fill:#69573f}@media(prefers-color-scheme:dark){.title{fill:#e8c98a}.hint{fill:#baaa90}}@media(prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<rect x="1" y="1" width="258" height="76" rx="9" fill="#0d0c09" stroke="#675131"/>
+<path d="M1 19V10Q1 1 10 1H30M230 77h20q9 0 9 -9v-10" stroke="#b8935f" stroke-width="2" fill="none"/>
+<rect x="15" y="18" width="42" height="42" rx="6" fill="#201b12" stroke="#675131"/>
+<text x="36" y="46" font-size="19" fill="#e8c98a" font-weight="700" text-anchor="middle">in</text>
+<text x="72" y="33" font-size="17" fill="#f5eee0" font-weight="700" >LINKEDIN</text>
+<text x="72" y="55" font-size="14" fill="#b9ac93" font-weight="400" >Unnati Mishra</text>
+<path d="M230 31l13 -13m-12 0h12v12" stroke="#e8c98a" stroke-width="2" fill="none"/>
+</svg>
